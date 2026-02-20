@@ -1,0 +1,23 @@
+# Logs
+*.log
+*.txt
+
+# Backend
+cirt-backend/target/
+cirt-backend/build/
+cirt-backend/uploads/
+
+# Frontend
+cirt-frontend/node_modules/
+cirt-frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
